@@ -1,0 +1,7 @@
+Welcome to the test wiki!
+
+<h1> TEST Tag </h1>
+
+<script>
+console.log("hello");
+</script>
